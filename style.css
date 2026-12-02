@@ -315,3 +315,9 @@ section.chapter[hidden] { display: none; }
 /* Software: 3D + 2D pe primul rand, restul pe al doilea */
 .sw-break { flex-basis: 100%; height: 0; margin-top: -18px; }
 @media (max-width: 640px) { .sw-break { display: none; } }
+/* desktop: 3D + 2D + Game engines incap pe primul rand */
+@media (min-width: 641px) {
+  .sw { margin-left: -17px; }
+  .sw-group { padding: 0 16px; }
+  .sw-group ul { gap: 12px 14px; }
+}
