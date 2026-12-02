@@ -321,3 +321,21 @@ section.chapter[hidden] { display: none; }
   .sw-group { padding: 0 16px; }
   .sw-group ul { gap: 12px 14px; }
 }
+/* Pagini pe post (Carousel: Mistakes in English) */
+.post-pages { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 20px; }
+.post-pages button { font: inherit; font-size: .8rem; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: transparent; color: var(--muted); border: 1px solid var(--border); cursor: pointer; }
+.post-pages button:hover { color: var(--text); }
+.post-pages button.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+/* Twinkle: imaginile in ordine, de la stanga la dreapta (nu pe coloane) */
+.masonry.ordered { columns: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; align-items: start; }
+.masonry.ordered a { margin-bottom: 0; }
+.masonry.ordered[hidden] { display: none; }
+/* desktop: primul rand (3D, 2D, Game engines) intins pe toata latimea, logo-urile distribuite egal */
+@media (min-width: 641px) {
+  .sw { row-gap: 0; }
+  .sw-group { margin-bottom: 20px; }
+}
+@media (min-width: 1080px) {
+  .sw-group:nth-child(-n+3) { flex: 1 1 auto; }
+  .sw-group:nth-child(-n+3) ul { justify-content: space-between; }
+}
