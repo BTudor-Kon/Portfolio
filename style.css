@@ -285,3 +285,19 @@ section.chapter[hidden] { display: none; }
 .contact .cv-row { margin-top: 18px; }
 .btn.cv { padding: 4px 14px; font-size: .78rem; font-weight: 500; color: var(--muted); }
 .btn.cv:hover { color: var(--text); }
+
+/* Swipe pe carusel: lasa scroll vertical, orizontal il preia JS */
+.feature-slide { touch-action: pan-y; will-change: transform; }
+/* Educatie: titlu pe rand separat + timeline */
+.edu-title { margin: 40px 0 16px; font-size: 1.25rem; }
+/* Randul cu firme: spatiu egal sus/jos, se adapteaza la inaltime */
+.work-sec { padding-bottom: 24px; }
+.bars.inline .bar.work { padding: 24px 0; align-items: center; }
+.work-sec .more { margin-top: 0; }
+@media (max-width: 640px) {
+  /* Made with: 1-6 logo-uri pe un rand, 7+ => 5 pe primul rand */
+  .tools { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .tools:has(> img:nth-of-type(7)) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .tools img { max-width: 52px; }
+}
+.feature-main { overflow-x: clip; }
