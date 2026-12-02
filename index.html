@@ -41,7 +41,7 @@
       <div class="sw-wrap"><div class="sw">
         <div class="sw-group"><span>3D</span><ul><li><img src="assets/logos/blender.png" alt="Blender" title="Blender"></li><li><img src="assets/logos/maya.png" alt="Maya" title="Maya"></li><li><img src="assets/logos/sketch-up.png" alt="SketchUp" title="SketchUp"></li><li><img src="assets/logos/v-ray.png" alt="V-Ray" title="V-Ray"></li><li><img src="assets/logos/substance-painter.png" alt="Substance Painter" title="Substance Painter"></li><li><img src="assets/logos/rizom-uv.png" alt="RizomUV" title="RizomUV"></li><li><img src="assets/logos/marmoset-toolbag.png" alt="Marmoset Toolbag" title="Marmoset Toolbag"></li><li><img src="assets/logos/clo-3d.png" alt="CLO 3D" title="CLO 3D"></li></ul></div>
         <div class="sw-group"><span>Game engines</span><ul><li><img src="assets/logos/unreal-engine-5.png" alt="Unreal Engine 5" title="Unreal Engine 5"></li><li><img src="assets/logos/unity.png" alt="Unity" title="Unity"></li></ul></div>
-        <div class="sw-group"><span>2D & design</span><ul><li><img src="assets/logos/photoshop.png" alt="Photoshop" title="Photoshop"></li><li><img src="assets/logos/adobe-illustrator.png" alt="Illustrator" title="Illustrator"></li><li><img src="assets/logos/figma.png" alt="Figma" title="Figma"></li><li><img src="assets/logos/light-room.png" alt="Lightroom" title="Lightroom"></li><li><img src="assets/logos/clip-studio-paint.png" alt="Clip Studio Paint" title="Clip Studio Paint"></li><li><img src="assets/logos/aseprite.png" alt="Aseprite" title="Aseprite"></li></ul></div>
+        <div class="sw-group"><span>2D & design</span><ul><li><img src="assets/logos/photoshop.png" alt="Photoshop" title="Photoshop"></li><li><img src="assets/logos/adobe-illustrator.png" alt="Illustrator" title="Illustrator"></li><li><img src="assets/logos/light-room.png" alt="Lightroom" title="Lightroom"></li><li><img src="assets/logos/figma.png" alt="Figma" title="Figma"></li><li><img src="assets/logos/clip-studio-paint.png" alt="Clip Studio Paint" title="Clip Studio Paint"></li><li><img src="assets/logos/aseprite.png" alt="Aseprite" title="Aseprite"></li></ul></div>
         <div class="sw-group"><span>Video</span><ul><li><img src="assets/logos/davinci-resolve.png" alt="DaVinci Resolve" title="DaVinci Resolve"></li></ul></div>
         <div class="sw-group"><span>AR & 3D print</span><ul><li><img src="assets/logos/arloopa.png" alt="Arloopa" title="Arloopa"></li><li><img src="assets/logos/prusa-slicer.png" alt="PrusaSlicer" title="PrusaSlicer"></li></ul></div>
       </div></div>
@@ -479,7 +479,10 @@
     <section id="contact" class="section contact">
       <h2>Let's work together</h2>
       <p>Open to 3D, design and visual storytelling projects.</p>
-      <a class="btn" href="mailto:btudor.kon@gmail.com">btudor.kon@gmail.com</a>
+      <div class="btn-row">
+        <a class="btn" href="mailto:btudor.kon@gmail.com">btudor.kon@gmail.com</a>
+        <a class="btn ghost cv" href="assets/cv/Tudor-Boicu-CV.pdf" download>Download CV</a>
+      </div>
       <ul class="links-row">
         <li><a href="https://www.artstation.com/btudor_kon" target="_blank" rel="noopener">ArtStation</a></li>
         <li><a href="https://www.behance.net/btudor_kon" target="_blank" rel="noopener">Behance</a></li>
@@ -521,7 +524,24 @@
       });
       fe.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
       fe.querySelector('.next').addEventListener('click', function () { go(i + 1); });
-      go(0);
+      // Swipe stanga/dreapta pe telefon
+      var x0 = null, y0 = 0, swiped = false;
+      a.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; swiped = false; }, { passive: true });
+      a.addEventListener('touchend', function (e) {
+        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { swiped = true; go(dx < 0 ? i + 1 : i - 1); }
+      }, { passive: true });
+      a.addEventListener('click', function (e) { if (swiped) { e.preventDefault(); swiped = false; } });
+      // Aceeasi inaltime pentru text la toate slide-urile (cel mai lung text decide)
+      var body = a.querySelector('.body');
+      function equal() {
+        var cur = i, max = 0; body.style.minHeight = '';
+        cards.forEach(function (c, k) { go(k); max = Math.max(max, body.offsetHeight); });
+        go(cur); body.style.minHeight = max + 'px';
+      }
+      var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(equal, 150); });
+      go(0); equal();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(equal);
     })();
   </script>
 

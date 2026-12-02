@@ -256,8 +256,9 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 700px) { .feature-slide { grid-template-columns: 1fr; } .feature-slide .media { min-height: 0; aspect-ratio: 16/10; } }
 #cats { display: none !important; } /* cardurile raman doar ca sursa pentru carusel */
 .feature-ctrl { position: absolute; right: 22px; bottom: 18px; display: flex; align-items: center; gap: 6px; }
-.feature-count { color: var(--muted); font-size: .82rem; letter-spacing: .08em; min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
-.feature-nav, .feature-nav.next { display: grid; margin: 0; border-top: 0; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; background: none; color: var(--text); opacity: .9; cursor: pointer; transition: color .2s, opacity .2s, transform .2s; }
+.feature-count { color: var(--muted); font-size: .95rem; letter-spacing: .08em; min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; }
+.feature-nav, .feature-nav.next { display: grid; margin: 0; border-top: 0; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: var(--text); opacity: .9; cursor: pointer; transition: color .2s, opacity .2s, transform .2s; }
+.feature-nav svg { width: 34px; height: 34px; }
 .feature-nav:hover { opacity: 1; color: var(--accent); }
 .feature-nav.prev:hover { transform: translateX(-2px); }
 .feature-nav.next:hover { transform: translateX(2px); }
@@ -268,7 +269,20 @@ section.chapter[hidden] { display: none; }
   .sw-group { padding: 0; border-left: 0; width: 100%; }
   .sw { margin-left: 0; gap: 18px 0; }
   .sw-group ul, .bar ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 8px; justify-items: center; width: 100%; }
+  /* ordinea pe telefon: 3D, 2D & design (toate pe un rand), Game engines, apoi Video + AR & 3D print pe acelasi rand */
+  .sw-group:nth-child(3) { order: 2; }
+  .sw-group:nth-child(3) ul { grid-template-columns: repeat(6, 1fr); gap: 14px 4px; }
+  .sw-group:nth-child(3) img { max-width: 44px; }
+  .sw-group:nth-child(2) { order: 3; }
+  .sw-group:nth-child(4), .sw-group:nth-child(5) { order: 4; }
+  .sw-group:nth-child(4), .sw-group:nth-child(5) { width: auto; display: flex; flex-direction: column; align-items: center; margin-right: 40px; }
+  .sw-group:nth-child(4) ul, .sw-group:nth-child(5) ul { display: flex; justify-content: center; gap: 14px; width: auto; }
   .bar.work ul { grid-template-columns: repeat(3, 1fr); }
   .bar img { height: 24px; max-width: 60px; }
   .bar.work img { height: 26px; max-width: 96px; }
 }
+
+.contact .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.contact .btn-row { align-items: center; }
+.btn.cv { padding: 4px 14px; font-size: .78rem; font-weight: 500; color: var(--muted); }
+.btn.cv:hover { color: var(--text); }
