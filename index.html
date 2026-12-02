@@ -53,7 +53,7 @@
 
   <main>
 
-    <section id="work" class="section">
+    <section id="work" class="section work-sec">
       <h2>Work</h2>
       <div class="filters" role="group" aria-label="Filter work">
         <button class="on" data-f="all">All</button>
@@ -472,7 +472,11 @@
         <li><span class="when">2022 – 2025</span><strong>3D Artist / Architect (volunteer)</strong> · Iasi.Travel Association<p>Historic landmarks recreated in 3D and optimized for 3D printing with municipal and cultural partners.</p></li>
         <li><span class="when">2022 – 2023</span><strong>Senior Editor, Product Image</strong> · Amazon Romania<p>High-volume retouching, color correction and QA for global e-commerce images.</p></li>
       </ol>
-      <p class="edu"><strong>Education:</strong> MSc Geography (Tourism &amp; Regional Development) and BSc Tourism Geography, Alexandru Ioan Cuza University, Iași. Both theses graded 10/10.</p>
+      <h3 class="edu-title">Education</h3>
+      <ol class="timeline edu-list">
+        <li><span class="when">2019 – 2021</span><strong>Master's Degree in Geography (Tourism &amp; Regional Development)</strong> · Alexandru Ioan Cuza University, Iași<p>Final grade 10/10, with a thesis on bringing gamification and digital entertainment into tourist experiences. Erasmus mobility as a Travel Agent in Iceland, applying spatial planning and community engagement to real destination management.</p></li>
+        <li><span class="when">2016 – 2019</span><strong>Bachelor's Degree in Tourism Geography</strong> · Alexandru Ioan Cuza University, Iași<p>Thesis graded 10/10. Strong base in environmental sustainability, spatial analysis and physical geography. Erasmus+ mobility in Brussels, working in hospitality front-of-house alongside academic research.</p></li>
+      </ol>
     </section>
 
     <!-- ========== CONTACT ========== -->
@@ -522,12 +526,40 @@
       });
       fe.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
       fe.querySelector('.next').addEventListener('click', function () { go(i + 1); });
-      // Swipe stanga/dreapta pe telefon
-      var x0 = null, y0 = 0, swiped = false;
-      a.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; swiped = false; }, { passive: true });
-      a.addEventListener('touchend', function (e) {
-        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
-        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { swiped = true; go(dx < 0 ? i + 1 : i - 1); }
+      // Swipe ca la caruselul de pe Instagram: cardul urmeaza degetul, urmatorul intra din lateral,
+      // dupa ~2 cm (75px) trece la urmatorul, altfel revine
+      var x0 = null, y0 = 0, dx = 0, drag = false, swiped = false, busy = false, ghost = null, gdir = 0, GAP = 16;
+      function fill(el, k) {
+        var c = cards[(k + cards.length) % cards.length];
+        el.querySelector('img').src = c.querySelector('img').getAttribute('src');
+        el.querySelector('.tag').textContent = c.querySelector('.tag').textContent;
+        el.querySelector('h3').textContent = c.querySelector('h3').textContent;
+        el.querySelector('.desc').textContent = c.querySelector('.body > p:last-child').textContent;
+      }
+      function makeGhost(dir) {
+        if (ghost && gdir === dir) return; if (ghost) ghost.remove();
+        ghost = a.cloneNode(true); gdir = dir; fill(ghost, i + dir);
+        ghost.setAttribute('aria-hidden', 'true'); ghost.style.position = 'absolute'; ghost.style.top = '0'; ghost.style.left = '0'; ghost.style.width = '100%';
+        a.parentNode.insertBefore(ghost, a.nextSibling);
+      }
+      function place(x, anim) {
+        var w = a.offsetWidth + GAP, t = anim ? 'transform .3s cubic-bezier(.25,.8,.25,1)' : 'none';
+        a.style.transition = t; a.style.transform = 'translateX(' + x + 'px)';
+        if (ghost) { ghost.style.transition = t; ghost.style.transform = 'translateX(' + (x + gdir * w) + 'px)'; }
+      }
+      function clean() { a.style.transition = a.style.transform = ''; if (ghost) { ghost.remove(); ghost = null; gdir = 0; } busy = false; }
+      a.addEventListener('touchstart', function (e) { if (busy) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; drag = false; swiped = false; }, { passive: true });
+      a.addEventListener('touchmove', function (e) {
+        if (x0 === null) return; dx = e.touches[0].clientX - x0; var dy = e.touches[0].clientY - y0;
+        if (!drag && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) drag = true;
+        if (drag && dx !== 0) { makeGhost(dx < 0 ? 1 : -1); place(dx, false); }
+      }, { passive: true });
+      a.addEventListener('touchend', function () {
+        if (x0 === null) return; x0 = null; if (!drag) return; swiped = true; busy = true;
+        if (Math.abs(dx) > 75 && ghost) {
+          var dir = gdir; place(-dir * (a.offsetWidth + GAP), true);
+          setTimeout(function () { go(i + dir); clean(); }, 310);
+        } else { place(0, true); setTimeout(clean, 310); }
       }, { passive: true });
       a.addEventListener('click', function (e) { if (swiped) { e.preventDefault(); swiped = false; } });
       // Aceeasi inaltime pentru text la toate slide-urile (cel mai lung text decide)
