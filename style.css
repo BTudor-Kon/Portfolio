@@ -275,11 +275,11 @@ section.chapter[hidden] { display: none; }
   .sw-group:nth-child(3) img { max-width: 44px; }
   .sw-group:nth-child(2) { order: 3; }
   .sw-group:nth-child(4), .sw-group:nth-child(5) { order: 4; }
-  .sw-group:nth-child(4) { width: 40%; }
-  .sw-group:nth-child(5) { width: 60%; }
-  .sw-group:nth-child(4) ul { grid-template-columns: 1fr; justify-items: start; }
-  .sw-group:nth-child(5) ul { grid-template-columns: repeat(2, 1fr); justify-items: start; }
+  .sw-group:nth-child(4), .sw-group:nth-child(5) { width: auto; display: flex; flex-direction: column; align-items: center; margin-right: 40px; }
+  .sw-group:nth-child(4) ul, .sw-group:nth-child(5) ul { display: flex; justify-content: center; gap: 14px; width: auto; }
   .bar.work ul { grid-template-columns: repeat(3, 1fr); }
   .bar img { height: 24px; max-width: 60px; }
   .bar.work img { height: 26px; max-width: 96px; }
 }
+
+.contact .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
