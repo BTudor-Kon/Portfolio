@@ -178,6 +178,7 @@ h2 { font-size: 2rem; margin-bottom: 28px; }
 .bar ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .bar img { display: block; height: 30px; width: auto; max-width: 96px; object-fit: contain; }
 .bar.work img { height: 34px; max-width: 120px; }
+.bar.work ul { flex: 1; justify-content: space-between; }
 @media (max-width: 640px) { .bar { flex-direction: column; align-items: flex-start; gap: 12px; } .bar p { flex: none; } .bar img { height: 26px; } }
 .grid.cats { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .cats .card h3 { font-size: 1.35rem; }
@@ -229,10 +230,9 @@ h2 { font-size: 2rem; margin-bottom: 28px; }
 section.chapter[hidden] { display: none; }
 .videos.lead-first figure:first-child { grid-column: 1 / -1; }
 .videos.lead-first figure:first-child video { max-height: 80vh; }
-.videos.lead-first { grid-template-columns: 1.6fr 1fr; }
-.videos.lead-first figure:nth-child(2) { grid-row: span 2; display: flex; flex-direction: column; }
-.videos.lead-first figure:nth-child(2) video { flex: 1 1 0; min-height: 0; height: 100%; object-fit: cover; }
-@media (max-width: 640px) { .videos.lead-first figure:nth-child(2) video { flex: none; height: auto; } }
+.videos.lead-first { grid-template-columns: 464px 400px; justify-content: center; align-items: start; }
+.videos.lead-first figure:nth-child(2) { grid-row: span 2; }
+@media (max-width: 920px) { .videos.lead-first { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .videos.lead-first { grid-template-columns: 1fr; } }
 .grid.cats { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
 .grid.cats .card .body { padding: 14px 16px; }
@@ -261,3 +261,14 @@ section.chapter[hidden] { display: none; }
 .feature-nav:hover { opacity: 1; color: var(--accent); }
 .feature-nav.prev:hover { transform: translateX(-2px); }
 .feature-nav.next:hover { transform: translateX(2px); }
+@media (max-width: 640px) {
+  .tools { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 8px; justify-items: center; }
+  .tools span { grid-column: 1 / -1; justify-self: start; }
+  .tools img { height: 26px; max-width: 60px; }
+  .sw-group { padding: 0; border-left: 0; width: 100%; }
+  .sw { margin-left: 0; gap: 18px 0; }
+  .sw-group ul, .bar ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 8px; justify-items: center; width: 100%; }
+  .bar.work ul { grid-template-columns: repeat(3, 1fr); }
+  .bar img { height: 24px; max-width: 60px; }
+  .bar.work img { height: 26px; max-width: 96px; }
+}
