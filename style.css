@@ -330,3 +330,12 @@ section.chapter[hidden] { display: none; }
 .masonry.ordered { columns: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; align-items: start; }
 .masonry.ordered a { margin-bottom: 0; }
 .masonry.ordered[hidden] { display: none; }
+/* desktop: primul rand (3D, 2D, Game engines) intins pe toata latimea, logo-urile distribuite egal */
+@media (min-width: 641px) {
+  .sw { row-gap: 0; }
+  .sw-group { margin-bottom: 20px; }
+}
+@media (min-width: 1080px) {
+  .sw-group:nth-child(-n+3) { flex: 1 1 auto; }
+  .sw-group:nth-child(-n+3) ul { justify-content: space-between; }
+}
