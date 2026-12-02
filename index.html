@@ -521,7 +521,24 @@
       });
       fe.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
       fe.querySelector('.next').addEventListener('click', function () { go(i + 1); });
-      go(0);
+      // Swipe stanga/dreapta pe telefon
+      var x0 = null, y0 = 0, swiped = false;
+      a.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; swiped = false; }, { passive: true });
+      a.addEventListener('touchend', function (e) {
+        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { swiped = true; go(dx < 0 ? i + 1 : i - 1); }
+      }, { passive: true });
+      a.addEventListener('click', function (e) { if (swiped) { e.preventDefault(); swiped = false; } });
+      // Aceeasi inaltime pentru text la toate slide-urile (cel mai lung text decide)
+      var body = a.querySelector('.body');
+      function equal() {
+        var cur = i, max = 0; body.style.minHeight = '';
+        cards.forEach(function (c, k) { go(k); max = Math.max(max, body.offsetHeight); });
+        go(cur); body.style.minHeight = max + 'px';
+      }
+      var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(equal, 150); });
+      go(0); equal();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(equal);
     })();
   </script>
 
