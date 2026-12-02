@@ -246,7 +246,7 @@ section.chapter[hidden] { display: none; }
 .feature-slide h3 { font-size: 1.5rem; margin: 6px 0 10px; }
 .feature-slide .desc { color: var(--muted); }
 .feature-main { position: relative; }
-.feature-thumbs { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-top: 12px; }
+.feature-thumbs { display: grid; grid-template-columns: repeat(8, 1fr); gap: 10px; margin-top: 12px; }
 .feature-thumbs button { position: relative; padding: 0; border: 2px solid var(--border); border-radius: 10px; overflow: hidden; aspect-ratio: 1; background: var(--surface); cursor: pointer; opacity: .6; font-family: inherit; transition: opacity .2s, border-color .2s; }
 .feature-thumbs button:hover { opacity: .9; }
 .feature-thumbs button.on { opacity: 1; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47, 217, 144, .25); }
@@ -271,8 +271,8 @@ section.chapter[hidden] { display: none; }
   .sw-group ul, .bar ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 8px; justify-items: center; width: 100%; }
   /* ordinea pe telefon: 3D, 2D & design (toate pe un rand), Game engines, apoi Video + AR & 3D print pe acelasi rand */
   .sw-group:nth-child(3) { order: 2; }
-  .sw-group:nth-child(3) ul { grid-template-columns: repeat(6, 1fr); gap: 14px 4px; }
-  .sw-group:nth-child(3) img { max-width: 44px; }
+  .sw-group:nth-child(3) ul { grid-template-columns: repeat(7, 1fr); gap: 14px 4px; }
+  .sw-group:nth-child(3) img { max-width: 40px; height: 24px; }
   .sw-group:nth-child(2) { order: 3; }
   .sw-group:nth-child(4), .sw-group:nth-child(5) { order: 4; }
   .sw-group:nth-child(4), .sw-group:nth-child(5) { width: auto; display: flex; flex-direction: column; align-items: center; margin-right: 40px; }
@@ -301,3 +301,16 @@ section.chapter[hidden] { display: none; }
   .tools img { max-width: 52px; }
 }
 .feature-main { overflow-x: clip; }
+
+/* Filtre Work: toate pe un rand (desktop); pe mobil: All pe rand separat, restul pe un rand care se deruleaza */
+.filters { flex-wrap: nowrap; gap: 8px; }
+.filters button { padding: 7px 13px; font-size: .84rem; white-space: nowrap; }
+@media (max-width: 1000px) {
+  .filters { display: grid; grid-template-columns: repeat(8, max-content); gap: 10px 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters button[data-f="all"] { grid-column: 1 / -1; justify-self: start; padding: 4px 11px; font-size: .72rem; }
+}
+/* Contact centrat intre linia de sus si cea de jos */
+.contact { padding-top: 54px; padding-bottom: 64px; }
+.contact .cv-row { margin-bottom: 0; }
+@media (max-width: 640px) { .hero-text { margin-top: 67px; } }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SIG MCX-Spear (EFT fan art) | Tudor Boicu</title>
-  <meta name="description" content="Campaign visuals for a promotional products distributor: brand launches, seasonal offers and a loyalty program, in Romanian and Dutch.">
+  <meta name="description" content="A SIG MCX-Spear rifle, rebuilt from every reference I could find on Google, YouTube and in Escape from Tarkov.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -72,6 +72,7 @@
   lb.querySelector('.lb-next').onclick=function(e){e.stopPropagation();show(i+1);};
   lb.addEventListener('click',function(){lb.hidden=true;img.src='';});
   document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.click();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});})();
+  document.querySelectorAll('video:not([muted])').forEach(function(v){v.volume=.5;});
   </script>
 
   <footer class="footer">
