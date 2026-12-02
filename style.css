@@ -283,3 +283,6 @@ section.chapter[hidden] { display: none; }
 }
 
 .contact .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.contact .btn-row { align-items: center; }
+.btn.cv { padding: 4px 14px; font-size: .78rem; font-weight: 500; color: var(--muted); }
+.btn.cv:hover { color: var(--text); }
