@@ -31,6 +31,12 @@
 
     <a class="hero-img zoom" href="../assets/img/marnie-house/hero.jpg"><img src="../assets/img/marnie-house/hero.jpg" alt="The Marsh House in Unreal Engine 5"></a>
 
+    <h2>Video</h2>
+    <div class="videos">
+      <figure><video src="../assets/video/ue5-1.mp4" poster="../assets/video/ue5-1.jpg" controls playsinline preload="none"></video><figcaption>Cinematic (with sound)</figcaption></figure>
+    </div>
+
+
     <dl class="meta">
       <div><dt>Role</dt><dd>3D Environment Artist</dd></div>
       <div><dt>Type</dt><dd>Personal fan art</dd></div>
@@ -62,6 +68,7 @@
   lb.querySelector('.lb-next').onclick=function(e){e.stopPropagation();show(i+1);};
   lb.addEventListener('click',function(){lb.hidden=true;img.src='';});
   document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.click();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});})();
+  document.querySelectorAll('video:not([muted])').forEach(function(v){v.volume=.5;});
   </script>
 
   <footer class="footer">

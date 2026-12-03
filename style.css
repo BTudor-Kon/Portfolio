@@ -180,7 +180,7 @@ h2 { font-size: 2rem; margin-bottom: 28px; }
 .bar.work img { height: 34px; max-width: 120px; }
 .bar.work ul { flex: 1; justify-content: space-between; }
 .bar.work li.cap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
-.bar.work li.cap span { color: #fff; font-size: .68rem; font-weight: 600; line-height: 1.1; text-align: center; white-space: nowrap; }
+.bar.work li.cap span { color: #fff; font-size: .8rem; font-weight: 700; line-height: 1.1; text-align: center; white-space: nowrap; }
 @media (max-width: 640px) { .bar { flex-direction: column; align-items: flex-start; gap: 12px; } .bar p { flex: none; } .bar img { height: 26px; } }
 .grid.cats { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .cats .card h3 { font-size: 1.35rem; }
@@ -348,3 +348,5 @@ section.chapter[hidden] { display: none; }
 .pairs a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); aspect-ratio: 1 / 1; }
 .pairs img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s; }
 .pairs a:hover img { transform: scale(1.03); }
+
+.bar.work li.wh img { background: #fff; padding: 5px 8px; border-radius: 6px; box-sizing: content-box; height: 24px; }
