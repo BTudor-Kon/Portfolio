@@ -360,3 +360,5 @@ section.chapter[hidden] { display: none; }
 .lightbox.long .lb-prev, .lightbox.long .lb-next { position: fixed; }
 
 .lightbox.long[hidden] { display: none; }
+.masonry.ordered.five { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 800px) { .masonry.ordered.five { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }
