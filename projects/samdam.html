@@ -93,7 +93,6 @@
 
     <div class="masonry ordered">
       <a class="zoom" href="../assets/img/samdam/c2-web-02.jpg"><img src="../assets/img/samdam/c2-web-02-thumb.jpg" alt="Website" loading="lazy"></a>
-      <a class="zoom" href="../assets/img/samdam/c2-web-01.jpg"><img src="../assets/img/samdam/c2-web-01-thumb.jpg" alt="Website" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c2-web-03.jpg"><img src="../assets/img/samdam/c2-web-03-thumb.jpg" alt="Website" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c2-web-04.jpg"><img src="../assets/img/samdam/c2-web-04-thumb.jpg" alt="Website" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c2-web-05.jpg"><img src="../assets/img/samdam/c2-web-05-thumb.jpg" alt="Website" loading="lazy"></a>
@@ -105,6 +104,10 @@
       <a class="zoom" href="../assets/img/samdam/c2-web-08.jpg"><img src="../assets/img/samdam/c2-web-08-thumb.jpg" alt="Website" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c2-web-07.jpg"><img src="../assets/img/samdam/c2-web-07-thumb.jpg" alt="Website" loading="lazy"></a>
     </div>
+        <h3 class="long-title">Vector logos</h3>
+    <div class="masonry ordered">
+      <a class="zoom" href="../assets/img/samdam/c2-web-01.jpg"><img src="../assets/img/samdam/c2-web-01-thumb.jpg" alt="Website" loading="lazy"></a>
+    </div>
     </section>
     <section class="chapter" id="ch3" hidden>
     <p class="chapter-no">Chapter 3</p>
@@ -115,7 +118,7 @@
     </div>
     <h3 class="long-title">Long layouts</h3>
     <p class="long-note">Full-length designs. Click an image to open it and scroll.</p>
-    <div class="masonry long">
+    <div class="masonry long" style="columns:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start">
       <a class="zoom" href="../assets/img/samdam/c3-pp-04.jpg"><img src="../assets/img/samdam/c3-pp-04-thumb.jpg" alt="Product presentation" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c3-pp-02.jpg"><img src="../assets/img/samdam/c3-pp-02-thumb.jpg" alt="Product presentation" loading="lazy"></a>
       <a class="zoom" href="../assets/img/samdam/c3-pp-03.jpg"><img src="../assets/img/samdam/c3-pp-03-thumb.jpg" alt="Product presentation" loading="lazy"></a>
@@ -153,7 +156,7 @@
   all.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();list=all.filter(function(x){return x.offsetParent!==null;});show(list.indexOf(a));});});
   lb.querySelector('.lb-prev').onclick=function(e){e.stopPropagation();show(i-1);};
   lb.querySelector('.lb-next').onclick=function(e){e.stopPropagation();show(i+1);};
-  lb.addEventListener('click',function(){lb.hidden=true;img.src='';});
+  lb.addEventListener('click',function(){lb.hidden=true;lb.classList.remove('long');img.removeAttribute('src');});
   document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lb.click();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});})();
   </script>
 
