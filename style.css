@@ -179,6 +179,8 @@ h2 { font-size: 2rem; margin-bottom: 28px; }
 .bar img { display: block; height: 30px; width: auto; max-width: 96px; object-fit: contain; }
 .bar.work img { height: 34px; max-width: 120px; }
 .bar.work ul { flex: 1; justify-content: space-between; }
+.bar.work li.cap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.bar.work li.cap span { color: #fff; font-size: .68rem; font-weight: 600; line-height: 1.1; text-align: center; white-space: nowrap; }
 @media (max-width: 640px) { .bar { flex-direction: column; align-items: flex-start; gap: 12px; } .bar p { flex: none; } .bar img { height: 26px; } }
 .grid.cats { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .cats .card h3 { font-size: 1.35rem; }
@@ -339,3 +341,10 @@ section.chapter[hidden] { display: none; }
   .sw-group:nth-child(-n+3) { flex: 1 1 auto; }
   .sw-group:nth-child(-n+3) ul { justify-content: space-between; }
 }
+
+/* Perechi 2D / 3D: doua imagini pe rand, aceeasi marime */
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+.pairs .pair-label { grid-column: 1 / -1; margin: 18px 0 -2px; color: var(--accent-2); font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.pairs a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); aspect-ratio: 1 / 1; }
+.pairs img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s; }
+.pairs a:hover img { transform: scale(1.03); }
