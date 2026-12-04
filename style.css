@@ -397,3 +397,4 @@ section.chapter[hidden] { display: none; }
   .sw > .sw-break { order: 1; }
   .sw > .sw-group:nth-child(n+5) { order: 3; }
 }
+.sw-group img.su-big { height: 32px; max-width: 48px; }
