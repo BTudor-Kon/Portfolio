@@ -272,8 +272,8 @@ section.chapter[hidden] { display: none; }
   .sw { margin-left: 0; gap: 18px 0; }
   .sw-group ul, .bar ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 8px; justify-items: center; width: 100%; }
   /* telefon: 3D, 2D & design (toate pe un rand), Game engines, apoi Video + AR & 3D print pe acelasi rand */
-  .sw-group:nth-child(2) ul { grid-template-columns: repeat(7, 1fr); gap: 14px 4px; }
-  .sw-group:nth-child(2) img { max-width: 40px; height: 24px; }
+  .sw-group:nth-child(2) ul { grid-template-columns: repeat(8, 1fr); gap: 14px 4px; }
+  .sw-group:nth-child(2) img { max-width: 36px; height: 22px; }
   .sw-group:nth-child(5), .sw-group:nth-child(6) { width: auto; display: flex; flex-direction: column; align-items: center; margin-right: 40px; }
   .sw-group:nth-child(5) ul, .sw-group:nth-child(6) ul { display: flex; justify-content: center; gap: 14px; width: auto; }
   .bar.work ul { grid-template-columns: repeat(3, 1fr); }
@@ -338,8 +338,8 @@ section.chapter[hidden] { display: none; }
   .sw-group { margin-bottom: 20px; }
 }
 @media (min-width: 1080px) {
-  .sw-group:nth-child(-n+3) { flex: 1 1 auto; }
-  .sw-group:nth-child(-n+3) ul { justify-content: space-between; }
+  .sw-group:nth-child(-n+2) { flex: 1 1 auto; }
+  .sw-group:nth-child(-n+2) ul { justify-content: space-between; }
 }
 
 /* Perechi 2D / 3D: doua imagini pe rand, aceeasi marime */
@@ -391,3 +391,9 @@ section.chapter[hidden] { display: none; }
 .bar.work li.cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; }
 .bars.inline .bar.work:not(.collab) { padding-bottom: 40px; }
 .bar.work:not(.collab) li.cap span { font-size: .5rem; font-weight: 300; letter-spacing: .03em; line-height: 1.15; }
+/* desktop: primul rand doar 3D + 2D; Game engines trece pe randul 2 */
+@media (min-width: 641px) {
+  .sw > .sw-group:nth-child(3) { order: 2; border-left: 0; }
+  .sw > .sw-break { order: 1; }
+  .sw > .sw-group:nth-child(n+5) { order: 3; }
+}
