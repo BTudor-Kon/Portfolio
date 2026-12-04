@@ -387,3 +387,6 @@ section.chapter[hidden] { display: none; }
 .bar.collab li.pc-cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; color: #c9a85c; font-size: .5rem; font-weight: 300; line-height: 1.15; text-align: center; letter-spacing: .03em; white-space: nowrap; }
 .bar.collab li.wcap span { color: #fff; margin-top: 0; }
 .bar.collab { padding-bottom: 40px; }
+.bar.work li.cap { position: relative; display: block; }
+.bar.work li.cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; }
+.bars.inline .bar.work:not(.collab) { padding-bottom: 40px; }
