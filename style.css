@@ -381,3 +381,5 @@ section.chapter[hidden] { display: none; }
 .grid-3-2 > a:nth-child(n+4) { grid-column: span 3; }
 .grid-3-2 img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16/10; border-radius: 10px; display: block; }
 @media (max-width: 640px) { .grid-3-2 > a, .grid-3-2 > a:nth-child(n+4) { grid-column: span 6; } }
+.flyer-set.narrow { justify-content: center; }
+.flyer-set.narrow a { flex: 0 1 260px; }
