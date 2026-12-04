@@ -362,3 +362,6 @@ section.chapter[hidden] { display: none; }
 .lightbox.long[hidden] { display: none; }
 .masonry.ordered.five { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 800px) { .masonry.ordered.five { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }
+.bars.inline .bar.collab { border-top: 1px solid var(--border); }
+.bar.collab img { height: 40px; max-width: 120px; }
+.bar.collab ul { justify-content: flex-start; gap: 18px 34px; }
