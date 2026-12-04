@@ -383,9 +383,10 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) { .grid-3-2 > a, .grid-3-2 > a:nth-child(n+4) { grid-column: span 6; } }
 .flyer-set.narrow { justify-content: center; }
 .flyer-set.narrow a { flex: 0 1 260px; }
-.bar.collab li.pc-cap { flex-direction: column; gap: 4px; }
-.bar.collab li.pc-cap span { color: #c9a85c; font-size: .5rem; font-weight: 300; line-height: 1.15; text-align: center; letter-spacing: .03em; white-space: nowrap; }
-.bar.collab li.wcap span { color: #fff; }
+.bar.collab li.pc-cap { position: relative; }
+.bar.collab li.pc-cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; color: #c9a85c; font-size: .5rem; font-weight: 300; line-height: 1.15; text-align: center; letter-spacing: .03em; white-space: nowrap; }
+.bar.collab li.wcap span { color: #fff; margin-top: 0; }
+.bar.collab { padding-bottom: 40px; }
 .bar.work li.cap { position: relative; display: block; }
 .bar.work li.cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; }
 .bars.inline .bar.work:not(.collab) { padding-bottom: 40px; }
