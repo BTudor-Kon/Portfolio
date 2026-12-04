@@ -363,5 +363,8 @@ section.chapter[hidden] { display: none; }
 .masonry.ordered.five { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 800px) { .masonry.ordered.five { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }
 .bars.inline .bar.collab { border-top: 1px solid var(--border); }
-.bar.collab img { height: 40px; max-width: 120px; }
-.bar.collab ul { justify-content: flex-start; gap: 18px 34px; }
+.bar.collab img { height: 38px; max-width: 110px; }
+.bar.collab ul { flex-wrap: nowrap; justify-content: space-between; gap: 18px; }
+.bar.collab li.big img { height: 50px; }
+.bar.collab li.sm img { height: 28px; max-width: 80px; }
+@media (max-width: 900px) { .bar.collab ul { flex-wrap: wrap; } }
