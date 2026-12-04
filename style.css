@@ -365,6 +365,8 @@ section.chapter[hidden] { display: none; }
 .bars.inline .bar.collab { border-top: 1px solid var(--border); }
 .bar.collab img { height: 38px; max-width: 110px; }
 .bar.collab ul { flex-wrap: nowrap; justify-content: space-between; gap: 18px; }
-.bar.collab li.big img { height: 50px; }
+.bar.collab ul { align-items: center; }
+.bar.collab li { display: flex; align-items: center; }
+.bar.collab li.big img { height: 50px; transform: translateY(-5px); }
 .bar.collab li.sm img { height: 28px; max-width: 80px; }
 @media (max-width: 900px) { .bar.collab ul { flex-wrap: wrap; } }
