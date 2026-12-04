@@ -389,3 +389,4 @@ section.chapter[hidden] { display: none; }
 .bar.work li.cap { position: relative; display: block; }
 .bar.work li.cap span { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 5px; }
 .bars.inline .bar.work:not(.collab) { padding-bottom: 40px; }
+.bar.work:not(.collab) li.cap span { font-size: .5rem; font-weight: 300; letter-spacing: .03em; line-height: 1.15; }
