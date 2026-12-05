@@ -422,3 +422,4 @@ section.chapter[hidden] { display: none; }
   .bar.work li span, .bar.collab li span { position: absolute !important; top: 100% !important; left: 50% !important; transform: translateX(-50%) !important; margin-top: 4px !important; }
   .bar.work ul, .bar.collab ul { row-gap: 40px !important; align-items: center !important; }
 }
+.bar.collab li.rcap span { color: #fff; }
