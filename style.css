@@ -402,3 +402,5 @@ section.chapter[hidden] { display: none; }
 @media (min-width: 901px) {
   .bar.collab ul { display: grid; grid-template-columns: repeat(7, 1fr); justify-items: center; align-items: center; row-gap: 34px; }
 }
+.bar.collab ul li img { max-width: none !important; width: auto; }
+.bar.collab li.wcap span { margin-top: 5px; }
