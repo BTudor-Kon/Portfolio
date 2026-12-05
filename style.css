@@ -428,3 +428,4 @@ section.chapter[hidden] { display: none; }
   .bar.collab ul { row-gap: 37px; }
   .bar.collab img[src*="collab-iasi-travel"], .bar.collab img[src*="collab-revive"] { transform: translateY(4px); }
 }
+@media (max-width: 640px) { .bar.work:not(.collab) ul { row-gap: 22px !important; } }
