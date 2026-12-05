@@ -415,3 +415,10 @@ section.chapter[hidden] { display: none; }
 }
 @media (max-width: 640px) { .bar.collab ul li.wcap img { max-height: 33px; } }
 @media (min-width: 641px) { .bar.collab li.pc-cap span { top: calc(50% + 22px); margin-top: 4px; } }
+/* regula: logo centrat pe linie, scrisul sub el nu conteaza la aliniere */
+@media (min-width: 641px) { .bar.work:not(.collab) ul li img { max-width: none !important; width: auto; } .bar.work:not(.collab) ul { justify-content: space-around; padding-right: 20px; } }
+@media (max-width: 640px) {
+  .bar.work ul li, .bar.collab ul li { position: relative !important; height: 36px; min-height: 0; justify-content: center !important; }
+  .bar.work li span, .bar.collab li span { position: absolute !important; top: 100% !important; left: 50% !important; transform: translateX(-50%) !important; margin-top: 4px !important; }
+  .bar.work ul, .bar.collab ul { row-gap: 40px !important; align-items: center !important; }
+}
