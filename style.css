@@ -424,3 +424,7 @@ section.chapter[hidden] { display: none; }
 }
 .bar.collab li.rcap span { color: #fff; }
 .bar.collab li.wcap img { transform: translateY(-3px); }
+@media (min-width: 901px) {
+  .bar.collab ul { row-gap: 37px; }
+  .bar.collab img[src*="collab-iasi-travel"], .bar.collab img[src*="collab-revive"] { transform: translateY(4px); }
+}
