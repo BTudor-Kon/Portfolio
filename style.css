@@ -423,3 +423,4 @@ section.chapter[hidden] { display: none; }
   .bar.work ul, .bar.collab ul { row-gap: 40px !important; align-items: center !important; }
 }
 .bar.collab li.rcap span { color: #fff; }
+.bar.collab li.wcap img { transform: translateY(-3px); }
