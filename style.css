@@ -425,7 +425,12 @@ section.chapter[hidden] { display: none; }
 .bar.collab li.rcap span { color: #fff; }
 .bar.collab li.wcap img { transform: translateY(-3px); }
 @media (min-width: 901px) {
-  .bar.collab ul { row-gap: 37px; }
+  .bar.collab ul { row-gap: 35px; }
   .bar.collab img[src*="collab-iasi-travel"], .bar.collab img[src*="collab-revive"] { transform: translateY(4px); }
 }
 @media (max-width: 640px) { .bar.work:not(.collab) ul { row-gap: 22px !important; } }
+@media (max-width: 640px) {
+  .bar.collab ul { row-gap: 22px !important; }
+  .bar.collab ul li:nth-child(-n+4) { margin-bottom: 18px; }
+  .bar.collab ul li:nth-child(n+5):nth-child(-n+8) { margin-bottom: 10px; }
+}
