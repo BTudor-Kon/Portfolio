@@ -549,7 +549,7 @@
         var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.title = c.querySelector('h3').textContent;
         b.innerHTML = '<img alt="" loading="lazy" src="' + c.querySelector('img').getAttribute('src') + '"><span></span>';
         b.querySelector('span').textContent = c.querySelector('h3').textContent;
-        b.addEventListener('click', function () { go(k); }); strip.appendChild(b); return b;
+        b.addEventListener('click', function () { if (k === i) { location.href = c.querySelector('a').getAttribute('href'); } else { go(k); } }); strip.appendChild(b); return b;
       });
       fe.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
       fe.querySelector('.next').addEventListener('click', function () { go(i + 1); });
