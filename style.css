@@ -443,14 +443,15 @@ section.chapter[hidden] { display: none; }
 .fleet-row img { display: block; width: 100%; height: auto; }
 @media (max-width: 700px) { .fleet-row { display: grid; grid-template-columns: repeat(2, 1fr); width: 100% !important; } .fleet-row a { flex: none !important; } }
 
-/* Knights of the Garden: harta mare in stanga; langa ea cartile 3 pe rand; restul 6 pe rand; concept art-urile la final in locurile libere de pe ultimul rand */
+/* Knights of the Garden: harta mare in stanga; langa ea cartile 3 pe rand; restul 6 pe rand; concept art-urile pe rand separat la final, fiecare cat 2 carti */
 .kg-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 16px; }
 .kg-grid a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
 .kg-grid img { display: block; width: 100%; height: auto; transition: transform .25s; }
 .kg-grid a:hover img { transform: scale(1.03); }
 .kg-grid .map { grid-column: 1 / 4; grid-row: 1 / 4; position: relative; background: #fff; }
 .kg-grid .map img { position: absolute; inset: 0; height: 100%; object-fit: contain; }
-.kg-grid .concept { align-self: center; }
+.kg-grid .concept { grid-column: span 2; align-self: start; }
+.kg-grid .concept:nth-last-child(2) { grid-column: 1 / span 2; }
 @media (max-width: 640px) {
   .kg-grid { grid-template-columns: repeat(6, 1fr); gap: 8px; }
   .kg-grid a { grid-column: span 2; }
