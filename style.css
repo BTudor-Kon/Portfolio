@@ -434,3 +434,11 @@ section.chapter[hidden] { display: none; }
   .bar.collab ul li:nth-child(-n+4) { margin-bottom: 18px; }
   .bar.collab ul li:nth-child(n+5):nth-child(-n+8) { margin-bottom: 10px; }
 }
+
+/* Sky Fleet: one row per faction, equal row spacing (no mosaic) */
+.fleet-label { margin: 28px 0 10px; color: var(--muted); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.fleet-row { display: flex; gap: 16px; align-items: flex-start; }
+.fleet-row a { min-width: 0; }
+.fleet-row a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.fleet-row img { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .fleet-row { display: grid; grid-template-columns: repeat(2, 1fr); width: 100% !important; } .fleet-row a { flex: none !important; } }
