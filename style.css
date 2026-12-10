@@ -475,3 +475,37 @@ section.chapter[hidden] { display: none; }
   #ch4 .masonry.long { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
   #ch4 .masonry.long a { margin-bottom: 0; border-radius: 6px; }
 }
+
+/* Princely Court, 1925 pe telefon: banner, apoi macheta printata 3D, apoi randarile */
+@media (max-width: 640px) {
+  #ch5 .masonry { columns: auto; display: flex; flex-direction: column; gap: 16px; }
+  #ch5 .masonry a { margin-bottom: 0; }
+  #ch5 .masonry a:nth-child(2) { order: -1; }
+}
+
+/* Heritage prints: orizontale grupate, apoi verticale */
+.masonry.ordered.hp { margin-top: 16px; }
+.masonry.ordered.hp-land { grid-template-columns: repeat(3, 1fr); }
+.masonry.ordered.hp-port { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 640px) {
+  .masonry.ordered.hp-land, .masonry.ordered.hp-port { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .hp a { border-radius: 6px; }
+}
+
+/* Leica: 4 randari pe primul rand, apoi wireframe, normal map, UV */
+@media (min-width: 801px) { .masonry.ordered.lc4 { grid-template-columns: repeat(4, 1fr); } }
+
+/* Genshin Polearm: pe PC, randuri cu poze de aceeasi inaltime, grupate dupa marime; pe telefon ca inainte */
+.gp-row { display: flex; gap: 16px; align-items: flex-start; margin-top: 16px; }
+.gp-row a { min-width: 0; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.gp-row img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) { .gp-row { display: block; margin-top: 0; } .gp-row a { flex: none !important; margin-top: 16px; } }
+
+@media (min-width: 801px) { .masonry.ordered.cb3 { grid-template-columns: repeat(3, 1fr); } }
+
+/* Environment Geography pe telefon: 3 pe rand, fiecare tip de geografie (munti, insule, vulcanic, desert, canion) incepe pe rand nou */
+@media (max-width: 640px) {
+  .masonry.geo { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+  .masonry.geo a { margin-bottom: 0; border-radius: 6px; }
+  .masonry.geo .grp-start { grid-column-start: 1; }
+}
