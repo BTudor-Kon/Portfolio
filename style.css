@@ -509,3 +509,10 @@ section.chapter[hidden] { display: none; }
   .masonry.geo a { margin-bottom: 0; border-radius: 6px; }
   .masonry.geo .grp-start { grid-column-start: 1; }
 }
+
+/* CLO 3D (Hoodie, Frieren): imaginea cu tiparele desfacute e prima pe telefon, ultima pe PC */
+@media (max-width: 640px) {
+  .masonry.clo { columns: auto; display: flex; flex-direction: column; gap: 16px; }
+  .masonry.clo a { margin-bottom: 0; }
+  .masonry.clo .pat { order: -1; }
+}
