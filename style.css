@@ -375,7 +375,7 @@ section.chapter[hidden] { display: none; }
 .flyer-set:first-child { border-top: 0; padding-top: 0; }
 .flyer-set a { flex: 1; min-width: 0; }
 .flyer-set img { width: 100%; height: auto; display: block; border-radius: 10px; }
-@media (max-width: 640px) { .flyer-set { flex-direction: column; } }
+@media (max-width: 640px) { .flyer-set { flex-direction: row; gap: 8px; padding: 16px 0; } .flyer-set.narrow a { flex: 1; } .flyer-set img { border-radius: 6px; } }
 .grid-3-2 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 16px; }
 .grid-3-2 > a { grid-column: span 2; }
 .grid-3-2 > a:nth-child(n+4) { grid-column: span 3; }
@@ -463,3 +463,9 @@ section.chapter[hidden] { display: none; }
 
 /* Twinkle cap. 5: stories incep pe un rand nou, ca sa nu se amestece cu postarile */
 .masonry.ordered .row-start { grid-column-start: 1; }
+
+/* Marketing (Twinkle) pe telefon: 3 imagini pe rand */
+@media (max-width: 640px) {
+  .tw-page .masonry.ordered { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .tw-page .masonry.ordered a { border-radius: 6px; }
+}
