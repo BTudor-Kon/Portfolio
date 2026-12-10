@@ -500,3 +500,5 @@ section.chapter[hidden] { display: none; }
 .gp-row a { min-width: 0; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
 .gp-row img { display: block; width: 100%; height: auto; }
 @media (max-width: 640px) { .gp-row { display: block; margin-top: 0; } .gp-row a { flex: none !important; margin-top: 16px; } }
+
+@media (min-width: 801px) { .masonry.ordered.cb3 { grid-template-columns: repeat(3, 1fr); } }
