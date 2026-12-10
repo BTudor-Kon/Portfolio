@@ -502,3 +502,10 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) { .gp-row { display: block; margin-top: 0; } .gp-row a { flex: none !important; margin-top: 16px; } }
 
 @media (min-width: 801px) { .masonry.ordered.cb3 { grid-template-columns: repeat(3, 1fr); } }
+
+/* Environment Geography pe telefon: 3 pe rand, fiecare tip de geografie (munti, insule, vulcanic, desert, canion) incepe pe rand nou */
+@media (max-width: 640px) {
+  .masonry.geo { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+  .masonry.geo a { margin-bottom: 0; border-radius: 6px; }
+  .masonry.geo .grp-start { grid-column-start: 1; }
+}
