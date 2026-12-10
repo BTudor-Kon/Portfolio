@@ -491,3 +491,6 @@ section.chapter[hidden] { display: none; }
   .masonry.ordered.hp-land, .masonry.ordered.hp-port { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .hp a { border-radius: 6px; }
 }
+
+/* Leica: 4 randari pe primul rand, apoi wireframe, normal map, UV */
+@media (min-width: 801px) { .masonry.ordered.lc4 { grid-template-columns: repeat(4, 1fr); } }
