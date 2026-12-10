@@ -460,3 +460,6 @@ section.chapter[hidden] { display: none; }
   .kg-grid .concept:nth-last-child(2) { grid-column: 1 / span 3; }
   .kg-grid .map img { position: static; height: auto; }
 }
+
+/* Twinkle cap. 5: stories incep pe un rand nou, ca sa nu se amestece cu postarile */
+.masonry.ordered .row-start { grid-column-start: 1; }
