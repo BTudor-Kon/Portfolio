@@ -469,3 +469,9 @@ section.chapter[hidden] { display: none; }
   .tw-page .masonry.ordered { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .tw-page .masonry.ordered a { border-radius: 6px; }
 }
+
+/* Samdam, Roll Ups pe telefon: 3 pe rand */
+@media (max-width: 640px) {
+  #ch4 .masonry.long { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+  #ch4 .masonry.long a { margin-bottom: 0; border-radius: 6px; }
+}
