@@ -482,3 +482,12 @@ section.chapter[hidden] { display: none; }
   #ch5 .masonry a { margin-bottom: 0; }
   #ch5 .masonry a:nth-child(2) { order: -1; }
 }
+
+/* Heritage prints: orizontale grupate, apoi verticale */
+.masonry.ordered.hp { margin-top: 16px; }
+.masonry.ordered.hp-land { grid-template-columns: repeat(3, 1fr); }
+.masonry.ordered.hp-port { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 640px) {
+  .masonry.ordered.hp-land, .masonry.ordered.hp-port { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .hp a { border-radius: 6px; }
+}
