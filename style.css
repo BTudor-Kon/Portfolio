@@ -441,7 +441,7 @@ section.chapter[hidden] { display: none; }
 .fleet-row a { min-width: 0; }
 .fleet-row a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
 .fleet-row img { display: block; width: 100%; height: auto; }
-@media (max-width: 700px) { .fleet-row { display: grid; grid-template-columns: repeat(2, 1fr); width: 100% !important; } .fleet-row a { flex: none !important; } }
+@media (max-width: 700px) { .fleet-row { display: grid; grid-template-columns: repeat(2, 1fr); width: 100% !important; } .fleet-row a { flex: none !important; aspect-ratio: 1 / 1; } .fleet-row img { height: 100%; object-fit: cover; object-position: center top; } }
 
 /* Knights of the Garden: harta mare in stanga; langa ea cartile 3 pe rand; restul 6 pe rand; concept art-urile pe rand separat la final, fiecare cat 2 carti */
 .kg-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 16px; }
