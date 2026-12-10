@@ -475,3 +475,10 @@ section.chapter[hidden] { display: none; }
   #ch4 .masonry.long { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
   #ch4 .masonry.long a { margin-bottom: 0; border-radius: 6px; }
 }
+
+/* Princely Court, 1925 pe telefon: banner, apoi macheta printata 3D, apoi randarile */
+@media (max-width: 640px) {
+  #ch5 .masonry { columns: auto; display: flex; flex-direction: column; gap: 16px; }
+  #ch5 .masonry a { margin-bottom: 0; }
+  #ch5 .masonry a:nth-child(2) { order: -1; }
+}
