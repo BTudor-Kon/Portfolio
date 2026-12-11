@@ -478,9 +478,9 @@ section.chapter[hidden] { display: none; }
 
 /* Princely Court, 1925 pe telefon: banner, apoi macheta printata 3D, apoi randarile */
 @media (max-width: 640px) {
-  #ch5 .masonry { columns: auto; display: flex; flex-direction: column; gap: 16px; }
-  #ch5 .masonry a { margin-bottom: 0; }
-  #ch5 .masonry a:nth-child(2) { order: -1; }
+  .pc-page #ch5 .masonry { columns: auto; display: flex; flex-direction: column; gap: 16px; }
+  .pc-page #ch5 .masonry a { margin-bottom: 0; }
+  .pc-page #ch5 .masonry a:nth-child(2) { order: -1; }
 }
 
 /* Heritage prints: orizontale grupate, apoi verticale */
@@ -516,3 +516,59 @@ section.chapter[hidden] { display: none; }
   .masonry.clo a { margin-bottom: 0; }
   .masonry.clo .pat { order: -1; }
 }
+
+/* ===== 11 Dec: reglaje PC + mobil ===== */
+
+/* Cultural Tourism cap. 1: toate cele 5 imagini la fel de mici (3 sus, 2 jos) */
+@media (min-width: 641px) { .grid-3-2 > a, .grid-3-2 > a:nth-child(n+4) { grid-column: span 2; } }
+
+/* Iasi City Bus: randul 3 incepe cu harta de texturi, langa ea UV-ul */
+.masonry.cb3 .row-start { grid-column-start: 1; }
+
+/* Environment Geography: aceeasi marime, ordonate pe randuri (fiecare tip de geografie incepe pe rand nou) */
+.masonry.geo { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+.masonry.geo a { margin-bottom: 0; }
+.masonry.geo img { aspect-ratio: 16 / 9; object-fit: cover; }
+.masonry.geo .grp-start { grid-column-start: 1; }
+@media (max-width: 640px) { .masonry.geo { gap: 8px; } }
+
+/* Leafborn & Stoneclad: 2 props pe rand (concept 2D + 3D, concept 2D + 3D) = 4 imagini pe rand pe PC */
+.pairs.four { display: grid; grid-template-columns: 1fr; gap: 22px 0; }
+.pairs.four .pair-card { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pairs.four .pair-label { grid-column: 1 / -1; margin: 0 0 -2px; }
+@media (min-width: 641px) {
+  .pairs.four { grid-template-columns: 1fr 1fr; gap: 26px 28px; }
+  .pairs.four .pair-card { gap: 10px; }
+}
+
+/* CLO 3D: pozele grupate dupa marime (late, inalte, tipare), mai mici, pe PC */
+@media (min-width: 641px) {
+  .masonry.cs { columns: auto; display: grid; grid-template-columns: repeat(calc(var(--n) * 3), 1fr); gap: 14px; align-items: start; }
+  .masonry.cs a { margin-bottom: 0; grid-column: span 3; }
+  .masonry.cs a.w { grid-column: span var(--n); }
+  .masonry.cs a.gs { grid-column: 1 / span 3; }
+  .masonry.cs a.gs.w { grid-column: 1 / span var(--n); }
+  .masonry.cs .k1 { order: 1; } .masonry.cs .k2 { order: 2; } .masonry.cs .k3 { order: 3; }
+}
+
+/* SIG MCX-Spear pe telefon: intai randarile, la final wireframe, UV si normal map */
+@media (max-width: 640px) {
+  .masonry.sig { columns: auto; display: flex; flex-direction: column; gap: 16px; }
+  .masonry.sig a { margin-bottom: 0; }
+  .masonry.sig .t1 { order: 1; } .masonry.sig .t2 { order: 2; } .masonry.sig .t3 { order: 3; }
+}
+
+/* Pe telefon: Role / Type pe un rand cand incape, altfel pe 2 sau 3 */
+@media (max-width: 640px) {
+  .meta { display: flex; flex-wrap: wrap; gap: 16px 32px; padding: 20px; }
+  .meta > div { flex: 0 1 auto; min-width: 0; }
+}
+
+/* Pe telefon: "inapoi" si "inainte" mereu unul sub altul, in stanga */
+@media (max-width: 640px) {
+  nav.next { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
+
+/* Heroes on Parallel Fronts: panourile in ordinea numerelor, in 2 grupuri; 3 pe rand pe PC, 2 pe telefon */
+.masonry.ordered.hf { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) { .masonry.ordered.hf { grid-template-columns: repeat(2, 1fr); gap: 8px; } .hf a { border-radius: 6px; } }
