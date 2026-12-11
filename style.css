@@ -632,3 +632,25 @@ section.chapter[hidden] { display: none; }
 /* Cultural Tourism chapter headings: year + smaller subtitle */
 .ct-page .chapter h2{margin:4px 0 0;line-height:1.15}
 .ct-page .chapter .chapter-sub{margin:6px 0 14px;font-size:1rem;line-height:1.3;font-weight:500;color:var(--muted)}
+
+/* CLO 3D: Streetwear/Hoodie (clo-1), PC: 4 tall images first, then colour variants + pattern sheet side by side */
+@media (min-width: 641px) {
+  .masonry.cs.c1 a[href$="img-03.jpg"], .masonry.cs.c1 a[href$="img-04.jpg"],
+  .masonry.cs.c1 a[href$="img-05.jpg"], .masonry.cs.c1 a[href$="img-06.jpg"] { order: 1; }
+  .masonry.cs.c1 a[href$="img-01.jpg"], .masonry.cs.c1 a[href$="img-02.jpg"] { order: 2; grid-column: span var(--n); }
+}
+
+/* CLO 3D clo-2, PC: pattern sheet cropped to the same height as the two jacket renders */
+@media (min-width: 641px) {
+  .masonry.cs.c2p a[href$="img-01.jpg"] img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+}
+
+/* CLO 3D clo-1, PC: colour variants as wide as two of the top images */
+@media (min-width: 641px) {
+  .masonry.cs.c1 a[href$="img-01.jpg"] { grid-column: span 6; }
+}
+
+/* CLO 3D clo-1, PC: pattern sheet cropped to the height of the colour-variants image */
+@media (min-width: 641px) {
+  .masonry.cs.c1 a[href$="img-02.jpg"] img { aspect-ratio: 0.9215; object-fit: cover; width: 100%; }
+}
