@@ -599,7 +599,7 @@ section.chapter[hidden] { display: none; }
   .masonry.cs a { margin-bottom: 0; border-radius: 8px; }
   .masonry.cs a.w { grid-column: 1 / -1; }
   .masonry.cs a.w.sh { grid-column: auto; }
-  .masonry.cs .k1 { order: 1; } .masonry.cs .k2 { order: 2; }
+  .masonry.cs .k1 { order: 1; } .masonry.cs .k2 { order: 2; } .masonry.cs .k3 { order: 3; }
   .masonry.cs .pat { order: -1; }
 }
 
