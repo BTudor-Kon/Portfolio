@@ -483,6 +483,10 @@ section.chapter[hidden] { display: none; }
   .pc-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .pc-page #ch5 .masonry a:nth-child(2) { order: -1; grid-column: 1 / -1; }
   .pc-page #ch5 .masonry a:last-child { grid-column: 1 / -1; }
+  /* stage 1-4: prima poza (macheta 3D print) ramane pe tot randul, restul 2 pe rand */
+  .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:first-child { grid-column: 1 / -1; }
+  .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:last-child:nth-child(odd) { grid-column: auto; }
+  .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
 
 /* Heritage prints: orizontale grupate, apoi verticale */
