@@ -654,3 +654,9 @@ section.chapter[hidden] { display: none; }
 @media (min-width: 641px) {
   .masonry.cs.c1 a[href$="img-02.jpg"] img { aspect-ratio: 0.9215; object-fit: cover; width: 100%; }
 }
+
+/* SIG MCX-Spear PC: scope image padded top and bottom (matching colours) so column 2 ends level with column 1 */
+@media (min-width: 900px) {
+  .masonry.sig a.sc { display: flex; align-items: center; aspect-ratio: 1.0864; background: linear-gradient(#e8e8e8 50%, #fff 50%); }
+  .masonry.sig a.sc img { width: 100%; height: auto; }
+}
