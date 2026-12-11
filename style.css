@@ -555,7 +555,16 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   .masonry.sig { columns: auto; display: flex; flex-direction: column; gap: 16px; }
   .masonry.sig a { margin-bottom: 0; }
-  .masonry.sig .t1 { order: 1; } .masonry.sig .t2 { order: 2; } .masonry.sig .t3 { order: 3; }
+  .masonry.sig a { order: 0; }
+  .masonry.sig a[href$="img-01.jpg"] { order: 1; } .masonry.sig a[href$="img-02.jpg"] { order: 2; }
+  .masonry.sig a[href$="img-03.jpg"] { order: 3; } .masonry.sig a[href$="img-04.jpg"] { order: 4; }
+  .masonry.sig a[href$="img-06.jpg"] { order: 5; } .masonry.sig a[href$="img-09.jpg"] { order: 6; }
+  .masonry.sig .t1 { order: 7; } .masonry.sig .t2 { order: 8; } .masonry.sig .t3 { order: 9; }
+}
+/* SIG MCX-Spear pe PC: coloana 1 = randari, coloana 2 = 2024/2026 + foaie 3 vederi + piese, coloana 3 = UV, wireframe, normal map, luneta */
+@media (min-width: 900px) {
+  .masonry.sig { columns: 3; column-gap: 16px; }
+  .masonry.sig .c2, .masonry.sig .c3 { break-before: column; }
 }
 
 /* Pe telefon: Role / Type pe un rand cand incape, altfel pe 2 sau 3 */
