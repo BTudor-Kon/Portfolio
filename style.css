@@ -624,3 +624,7 @@ section.chapter[hidden] { display: none; }
   .ct-page .masonry a { margin-bottom: 0; border-radius: 8px; }
   .ct-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+/* Historic Buildings of Iasi: in ordine, 4 pe rand pe PC (2 perechi), 2 pe rand pe telefon */
+.masonry.ordered.ib { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 640px) { .masonry.ordered.ib { grid-template-columns: repeat(2, 1fr); gap: 8px; } .ib a { border-radius: 8px; } }
