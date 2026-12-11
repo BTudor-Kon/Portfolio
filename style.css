@@ -644,3 +644,8 @@ section.chapter[hidden] { display: none; }
 @media (min-width: 641px) {
   .masonry.cs.c2p a[href$="img-01.jpg"] img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
 }
+
+/* CLO 3D clo-1, PC: colour variants as wide as two of the top images */
+@media (min-width: 641px) {
+  .masonry.cs.c1 a[href$="img-01.jpg"] { grid-column: span 6; }
+}
