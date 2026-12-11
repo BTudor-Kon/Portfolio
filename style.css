@@ -613,3 +613,14 @@ section.chapter[hidden] { display: none; }
   .masonry.il a { margin-bottom: 0; border-radius: 8px; order: var(--o); }
   .masonry.il a.fu { grid-column: 1 / -1; }
 }
+
+/* Cultural Tourism pe telefon: 2 poze pe rand (ultima singura pe tot randul) */
+@media (max-width: 640px) {
+  .ct-page .grid-3-2 { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ct-page .grid-3-2 > a, .ct-page .grid-3-2 > a:nth-child(n+4) { grid-column: auto; }
+  .ct-page .grid-3-2 > a:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .ct-page .grid-3-2 img { border-radius: 8px; }
+  .ct-page .masonry { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .ct-page .masonry a { margin-bottom: 0; border-radius: 8px; }
+  .ct-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
