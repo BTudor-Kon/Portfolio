@@ -649,3 +649,8 @@ section.chapter[hidden] { display: none; }
 @media (min-width: 641px) {
   .masonry.cs.c1 a[href$="img-01.jpg"] { grid-column: span 6; }
 }
+
+/* CLO 3D clo-1, PC: pattern sheet cropped to the height of the colour-variants image */
+@media (min-width: 641px) {
+  .masonry.cs.c1 a[href$="img-02.jpg"] img { aspect-ratio: 0.934; object-fit: cover; width: 100%; }
+}
