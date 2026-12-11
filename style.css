@@ -622,3 +622,9 @@ section.chapter[hidden] { display: none; }
 /* Historic Buildings of Iasi: in ordine, 4 pe rand pe PC (2 perechi), 2 pe rand pe telefon */
 .masonry.ordered.ib { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 640px) { .masonry.ordered.ib { grid-template-columns: repeat(2, 1fr); gap: 8px; } .ib a { border-radius: 8px; } }
+
+/* Princely Court, The exhibition pe telefon: cele 3 poze mari, una sub alta */
+@media (max-width: 640px) {
+  .pc-page .masonry.exh { display: block; columns: auto; }
+  .pc-page .masonry.exh a { margin-bottom: 16px; }
+}
