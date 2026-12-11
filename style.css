@@ -660,3 +660,16 @@ section.chapter[hidden] { display: none; }
   .masonry.sig a.sc { display: flex; align-items: center; aspect-ratio: 1.0864; background: linear-gradient(#e8e8e8 50%, #fff 50%); }
   .masonry.sig a.sc img { width: 100%; height: auto; }
 }
+
+/* Digimon (doar PC): rand 1 = cele 3 poze inalte, rand 2 = poza lunga, rand 3 = celelalte 3 */
+@media (min-width: 641px) {
+  .masonry.dg { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
+  .masonry.dg a { margin-bottom: 0; }
+  .masonry.dg a[href$="img-02.jpg"] { order: 1; }
+  .masonry.dg a[href$="img-03.jpg"] { order: 2; }
+  .masonry.dg a[href$="img-04.jpg"] { order: 3; }
+  .masonry.dg a[href$="img-01.jpg"] { order: 4; grid-column: 1 / -1; }
+  .masonry.dg a[href$="img-05.jpg"] { order: 5; }
+  .masonry.dg a[href$="img-06.jpg"] { order: 6; }
+  .masonry.dg a[href$="img-07.jpg"] { order: 7; }
+}
