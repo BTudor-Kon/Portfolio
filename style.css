@@ -590,3 +590,20 @@ section.chapter[hidden] { display: none; }
   main.project .grid .card .tag { font-size: .62rem; }
   main.project .grid .card .body p:not(.tag) { display: none; }
 }
+
+/* CLO 3D pe telefon: 2 poze pe rand (cele late si tiparele pe tot randul) */
+@media (max-width: 640px) {
+  .masonry.cs { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .masonry.cs a { margin-bottom: 0; border-radius: 8px; }
+  .masonry.cs a.w { grid-column: 1 / -1; }
+  .masonry.cs a.w.sh { grid-column: auto; }
+  .masonry.cs .k1 { order: 1; } .masonry.cs .k2 { order: 2; }
+  .masonry.cs .pat { order: -1; }
+}
+
+/* 2D Illustrations pe telefon: 2 pe rand, grupate dupa marime (portret A4, foarte inalte, patrate, late, benzi) */
+@media (max-width: 640px) {
+  .masonry.il { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .masonry.il a { margin-bottom: 0; border-radius: 8px; order: var(--o); }
+  .masonry.il a.fu { grid-column: 1 / -1; }
+}
