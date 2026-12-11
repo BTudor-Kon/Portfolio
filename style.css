@@ -639,3 +639,8 @@ section.chapter[hidden] { display: none; }
   .masonry.cs.c1 a[href$="img-05.jpg"], .masonry.cs.c1 a[href$="img-06.jpg"] { order: 1; }
   .masonry.cs.c1 a[href$="img-01.jpg"], .masonry.cs.c1 a[href$="img-02.jpg"] { order: 2; grid-column: span var(--n); }
 }
+
+/* CLO 3D clo-2, PC: pattern sheet cropped to the same height as the two jacket renders */
+@media (min-width: 641px) {
+  .masonry.cs.c2p a[href$="img-01.jpg"] img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+}
