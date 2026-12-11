@@ -480,13 +480,9 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   .pc-page .masonry { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
   .pc-page .masonry a { margin-bottom: 0; border-radius: 8px; }
-  .pc-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .pc-page #ch5 .masonry a:nth-child(2) { order: -1; grid-column: 1 / -1; }
-  .pc-page #ch5 .masonry a:last-child { grid-column: 1 / -1; }
   /* stage 1-4: prima poza (macheta 3D print) ramane pe tot randul, restul 2 pe rand */
   .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:first-child { grid-column: 1 / -1; }
-  .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:last-child:nth-child(odd) { grid-column: auto; }
-  .pc-page :is(#ch1, #ch2, #ch3, #ch4) .masonry a:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
 
 /* Heritage prints: orizontale grupate, apoi verticale */
@@ -618,11 +614,9 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   .ct-page .grid-3-2 { grid-template-columns: 1fr 1fr; gap: 8px; }
   .ct-page .grid-3-2 > a, .ct-page .grid-3-2 > a:nth-child(n+4) { grid-column: auto; }
-  .ct-page .grid-3-2 > a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .ct-page .grid-3-2 img { border-radius: 8px; }
   .ct-page .masonry { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
   .ct-page .masonry a { margin-bottom: 0; border-radius: 8px; }
-  .ct-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* Historic Buildings of Iasi: in ordine, 4 pe rand pe PC (2 perechi), 2 pe rand pe telefon */
