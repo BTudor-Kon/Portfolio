@@ -476,11 +476,13 @@ section.chapter[hidden] { display: none; }
   #ch4 .masonry.long a { margin-bottom: 0; border-radius: 6px; }
 }
 
-/* Princely Court, 1925 pe telefon: banner, apoi macheta printata 3D, apoi randarile */
+/* Princely Court pe telefon: 2 poze pe rand in fiecare stage; 1925: macheta printata 3D prima, pe tot randul; ultima poza singura pe tot randul */
 @media (max-width: 640px) {
-  .pc-page #ch5 .masonry { columns: auto; display: flex; flex-direction: column; gap: 16px; }
-  .pc-page #ch5 .masonry a { margin-bottom: 0; }
-  .pc-page #ch5 .masonry a:nth-child(2) { order: -1; }
+  .pc-page .masonry { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .pc-page .masonry a { margin-bottom: 0; border-radius: 8px; }
+  .pc-page .masonry a:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .pc-page #ch5 .masonry a:nth-child(2) { order: -1; grid-column: 1 / -1; }
+  .pc-page #ch5 .masonry a:last-child { grid-column: 1 / -1; }
 }
 
 /* Heritage prints: orizontale grupate, apoi verticale */
