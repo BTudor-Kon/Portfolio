@@ -718,3 +718,12 @@ section.chapter[hidden] { display: none; }
   .masonry.cs a.w.tall { grid-column: span 5; align-self: stretch; }
   .masonry.cs a.w.tall img { width: 100%; height: 100%; object-fit: cover; }
 }
+
+/* Princely Court (PC), stages 2 and 3: the two white wireframes stacked in column 3, no empty slot in row 2 */
+@media (min-width: 641px) {
+  .pc-page .masonry.wcol { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+  .pc-page .masonry.wcol a { margin-bottom: 0; }
+  .pc-page .masonry.wcol a.wf { grid-column: 3; }
+  .pc-page .masonry.wcol a.r1 { grid-row: 1; }
+  .pc-page .masonry.wcol a.r2 { grid-row: 2; }
+}
