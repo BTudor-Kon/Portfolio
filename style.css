@@ -582,7 +582,8 @@ section.chapter[hidden] { display: none; }
 
 /* Heroes on Parallel Fronts: panourile in ordinea numerelor, in 2 grupuri; 3 pe rand pe PC, 2 pe telefon */
 .masonry.ordered.hf { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 640px) { .masonry.ordered.hf { grid-template-columns: repeat(2, 1fr); gap: 8px; } .hf a { border-radius: 6px; } }
+@media (max-width: 640px) { .masonry.ordered.hf { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.masonry.ordered.hf-land, .masonry.ordered.hf-port { grid-template-columns: repeat(3, 1fr); gap: 6px; } .hf a { border-radius: 6px; } }
 
 /* Pagini de categorie pe telefon: 2 proiecte pe rand (poza, tip, titlu) */
 @media (max-width: 640px) {
