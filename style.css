@@ -689,3 +689,8 @@ section.chapter[hidden] { display: none; }
 .masonry.ordered.hf-port a { aspect-ratio: 3/4; }
 .masonry.ordered.hf-land a img, .masonry.ordered.hf-port a img { height: 100%; object-fit: cover; }
 .masonry.ordered.hf-port { margin-top: 16px; }
+
+/* SIG MCX-Spear PC: texture sheet (col 3, last) cropped top/bottom so column 3 ends level with columns 1-2 */
+@media (min-width: 900px) {
+  .masonry.sig a[href$="img-05.jpg"] img { aspect-ratio: 1.2055; object-fit: cover; width: 100%; height: auto; }
+}
