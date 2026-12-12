@@ -683,3 +683,8 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   .lightbox::after { content: ""; position: fixed; top: 12px; right: 12px; width: 22px; height: 22px; border-radius: 50%; background: rgba(19,29,59,.85) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M12 12l12 12M24 12L12 24' stroke='%236ba8f6' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% no-repeat; border: 1px solid rgba(107,168,246,.5); box-sizing: border-box; pointer-events: none; z-index: 60; }
 }
+
+.masonry.ordered.hf-land a, .masonry.ordered.hf-port a { aspect-ratio: 3/2; }
+.masonry.ordered.hf-port a { aspect-ratio: 3/4; }
+.masonry.ordered.hf-land a img, .masonry.ordered.hf-port a img { height: 100%; object-fit: cover; }
+.masonry.ordered.hf-port { margin-top: 16px; }
