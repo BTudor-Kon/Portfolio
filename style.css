@@ -698,3 +698,11 @@ section.chapter[hidden] { display: none; }
 /* Leica: normal map + UV (square) scaled down, not cropped, so they match the height of the other pictures */
 .masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) { aspect-ratio: 640 / 431; display: flex; justify-content: center; }
 .masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) img { height: 100%; width: auto; }
+
+/* Cyberpunk Revolver + Iasi City Bus (PC): texture sheet + UV scaled down, not cropped, to the height of the other pictures */
+@media (min-width: 801px) {
+  .masonry.ordered:not(.cb3) a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"]) { aspect-ratio: 260 / 147; }
+  .masonry.ordered.cb3 a:is([href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) { aspect-ratio: 352 / 139; }
+  .masonry.ordered a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"], [href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) { display: flex; justify-content: center; }
+  .masonry.ordered a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"], [href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) img { height: 100%; width: auto; }
+}
