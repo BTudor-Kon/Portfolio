@@ -738,3 +738,8 @@ section.chapter[hidden] { display: none; }
   .masonry.dg .dg-row a[href$="img-07.jpg"] { flex: 2.550 1 0; }
   .masonry.dg .dg-row a img { width: 100%; height: auto; display: block; }
 }
+
+/* CLO 3D: Frieren Outfit (PC): pattern sheet as wide as two pictures */
+@media (min-width: 641px) {
+  .masonry.cs a.w.w2, .masonry.cs a.gs.w.w2 { grid-column: 1 / span 6; }
+}
