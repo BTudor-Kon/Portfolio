@@ -694,3 +694,7 @@ section.chapter[hidden] { display: none; }
 @media (min-width: 900px) {
   .masonry.sig a[href$="img-05.jpg"] img { aspect-ratio: 1.2055; object-fit: cover; width: 100%; height: auto; }
 }
+
+/* Leica: normal map + UV (square) scaled down, not cropped, so they match the height of the other pictures */
+.masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) { aspect-ratio: 640 / 431; display: flex; justify-content: center; }
+.masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) img { height: 100%; width: auto; }
