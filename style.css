@@ -689,3 +689,32 @@ section.chapter[hidden] { display: none; }
 .masonry.ordered.hf-port a { aspect-ratio: 3/4; }
 .masonry.ordered.hf-land a img, .masonry.ordered.hf-port a img { height: 100%; object-fit: cover; }
 .masonry.ordered.hf-port { margin-top: 16px; }
+
+/* SIG MCX-Spear PC: texture sheet (col 3, last) cropped top/bottom so column 3 ends level with columns 1-2 */
+@media (min-width: 900px) {
+  .masonry.sig a[href$="img-05.jpg"] img { aspect-ratio: 1.2055; object-fit: cover; width: 100%; height: auto; }
+}
+
+/* Leica: normal map + UV (square) scaled down, not cropped, so they match the height of the other pictures */
+.masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) { aspect-ratio: 640 / 431; display: flex; justify-content: center; }
+.masonry.ordered.lc4 a:is([href$="img-01.jpg"], [href$="img-07.jpg"]) img { height: 100%; width: auto; }
+
+/* Cyberpunk Revolver + Iasi City Bus (PC): texture sheet + UV scaled down, not cropped, to the height of the other pictures */
+@media (min-width: 801px) {
+  .masonry.ordered:not(.cb3) a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"]) { aspect-ratio: 260 / 147; }
+  .masonry.ordered.cb3 a:is([href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) { aspect-ratio: 352 / 139; }
+  .masonry.ordered a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"], [href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) { display: flex; justify-content: center; }
+  .masonry.ordered a:is([href*="cyberpunk-revolver/img-04.jpg"], [href*="cyberpunk-revolver/img-05.jpg"], [href*="city-bus/img-02.jpg"], [href*="city-bus/img-03.jpg"]) img { height: 100%; width: auto; }
+}
+
+/* The Marsh House: 3 per row, 2 rows on PC (2 per row on phone); all same height, extra-tall render cropped */
+.masonry.ordered.mh { grid-template-columns: repeat(3, 1fr); }
+.masonry.ordered.mh a { aspect-ratio: 352 / 186; }
+.masonry.ordered.mh a img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .masonry.ordered.mh { grid-template-columns: repeat(2, 1fr); gap: 8px; } .mh a { border-radius: 6px; } }
+
+/* CLO 3D: Medieval Gown (PC): pattern sheet as tall as the two renders (slightly wider cell, light side crop) */
+@media (min-width: 641px) {
+  .masonry.cs a.w.tall { grid-column: span 5; align-self: stretch; }
+  .masonry.cs a.w.tall img { width: 100%; height: 100%; object-fit: cover; }
+}
