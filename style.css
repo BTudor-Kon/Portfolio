@@ -718,3 +718,23 @@ section.chapter[hidden] { display: none; }
   .masonry.cs a.w.tall { grid-column: span 5; align-self: stretch; }
   .masonry.cs a.w.tall img { width: 100%; height: 100%; object-fit: cover; }
 }
+
+/* Princely Court (PC), stages 2 and 3: the two white wireframes stacked in column 3, no empty slot in row 2 */
+@media (min-width: 641px) {
+  .pc-page .masonry.wcol { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+  .pc-page .masonry.wcol a { margin-bottom: 0; }
+  .pc-page .masonry.wcol a.wf { grid-column: 3; }
+  .pc-page .masonry.wcol a.r1 { grid-row: 1; }
+  .pc-page .masonry.wcol a.r2 { grid-row: 2; }
+}
+
+/* Digimon (PC): last row justified - all 3 pictures the same height, no crop, widths follow the aspect ratios (flex-grow = width/height) */
+.masonry.dg .dg-row { display: contents; }
+@media (min-width: 641px) {
+  .masonry.dg .dg-row { display: flex; gap: 14px; grid-column: 1 / -1; order: 5; align-items: flex-start; }
+  .masonry.dg .dg-row a { min-width: 0; margin-bottom: 0; }
+  .masonry.dg .dg-row a[href$="img-05.jpg"] { flex: 1.214 1 0; }
+  .masonry.dg .dg-row a[href$="img-06.jpg"] { flex: 1.011 1 0; }
+  .masonry.dg .dg-row a[href$="img-07.jpg"] { flex: 2.550 1 0; }
+  .masonry.dg .dg-row a img { width: 100%; height: auto; display: block; }
+}
