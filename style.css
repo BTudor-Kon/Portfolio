@@ -763,7 +763,7 @@ section.chapter[hidden] { display: none; }
 .card .tag { font-size: .646rem; }
 
 /* Footer Home button (2026-12-15) */
-.footer .home-btn { display: inline-block; margin: 0 0 18px; padding: 3.8px 24.7px; line-height: 1.4; border-radius: 999px; background: var(--accent); color: #0d152e; font-weight: 700; font-size: .9025rem; text-decoration: none; }
+.footer .home-btn { display: inline-block; margin: 0 0 18px; padding: 2px 14px; line-height: 1.35; border-radius: 999px; background: var(--accent-2); color: #0d152e; font-weight: 600; font-size: .8rem; text-decoration: none; }
 .footer .home-btn:hover { filter: brightness(1.1); }
 
 /* Videos opened full screen: show the whole frame, never cropped/zoomed */
@@ -771,3 +771,25 @@ video:fullscreen { object-fit: contain !important; background: #000; }
 video:-webkit-full-screen { object-fit: contain !important; background: #000; }
 .footer:has(.home-btn) { padding-top: 22px; }
 .footer:has(.home-btn) p { margin-top: 0; }
+
+/* Mobile: filtre Work - All fix, estompare + bara de swipe */
+.fbar { display: none; }
+@media (max-width: 1000px) {
+  .filters { -webkit-mask-image: linear-gradient(to right, #000 80%, transparent); mask-image: linear-gradient(to right, #000 80%, transparent); }
+  .filters.at-end { -webkit-mask-image: none; mask-image: none; }
+  .filters button[data-f="all"] { position: sticky; left: 0; z-index: 1; }
+  .fbar { display: block; height: 3px; background: var(--border); border-radius: 3px; margin: -16px 0 26px; position: relative; overflow: hidden; }
+  .fbar i { position: absolute; top: 0; bottom: 0; left: 0; background: var(--accent-2); border-radius: 3px; }
+}
+/* Mobile: dupa filtrare, 2 carduri pe rand */
+@media (max-width: 640px) {
+  #projs { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  #projs .card .body { padding: 10px 12px 12px; gap: 4px; }
+  #projs .card h3 { font-size: .95rem; }
+  #projs .card .tag { font-size: .487rem; text-wrap: balance; }
+  #projs .card .body p:not(.tag) { display: none; }
+}
+/* Marketing: butoanele Post in grila egala */
+.post-pages { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; }
+.post-pages button { padding: 5px 0; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .post-pages { grid-template-columns: repeat(6, 1fr); } .post-pages button { font-size: .74rem; padding: 2px 0; line-height: 1.3; } }
