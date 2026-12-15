@@ -749,6 +749,9 @@ section.chapter[hidden] { display: none; }
   .masonry.il { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
   .masonry.il a { margin-bottom: 0; border-radius: 8px; }
 }
+/* randuri cu inaltimi apropiate: crop la aceeasi inaltime (originalul se deschide in lightbox) */
+@media (min-width: 641px) { .masonry.il:not(.cp) a[style*="--w3"] img { width: 100%; aspect-ratio: var(--w3); object-fit: cover; } }
+@media (max-width: 640px) { .masonry.il:not(.cp) a[style*="--w2"] img { width: 100%; aspect-ratio: var(--w2); object-fit: cover; } }
 /* Car Paint: video in stanga, 2 poze una peste alta in dreapta; video cat cele 2 poze */
 .masonry.il.cp { columns: auto; display: grid; grid-template-columns: 0.84fr 1fr; gap: 8px; align-items: start; max-width: 760px; }
 .masonry.il.cp a { margin-bottom: 0; border-radius: 8px; }
