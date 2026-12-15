@@ -763,7 +763,7 @@ section.chapter[hidden] { display: none; }
 .card .tag { font-size: .646rem; }
 
 /* Footer Home button (2026-12-15) */
-.footer .home-btn { display: inline-block; margin: 0 0 18px; padding: 2px 14px; line-height: 1.35; border-radius: 999px; background: var(--accent-2); color: #0d152e; font-weight: 600; font-size: .8rem; text-decoration: none; }
+.footer .home-btn { display: inline-block; margin: 0 0 18px; padding: 2px 14px; line-height: 1.35; border-radius: 999px; background: transparent; color: var(--accent-2); border: 1px solid var(--accent-2); font-weight: 600; font-size: .8rem; text-decoration: none; }
 .footer .home-btn:hover { filter: brightness(1.1); }
 
 /* Videos opened full screen: show the whole frame, never cropped/zoomed */
