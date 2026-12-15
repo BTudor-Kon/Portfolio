@@ -590,7 +590,7 @@ section.chapter[hidden] { display: none; }
   main.project .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   main.project .grid .card .body { padding: 10px 12px 12px; gap: 4px; }
   main.project .grid .card h3 { font-size: .95rem; }
-  main.project .grid .card .tag { font-size: .513rem; }
+  main.project .grid .card .tag { font-size: .487rem; text-wrap: balance; }
   main.project .grid .card .body p:not(.tag) { display: none; }
 }
 
