@@ -791,6 +791,6 @@ video:-webkit-full-screen { object-fit: contain !important; background: #000; }
 }
 /* Marketing: butoanele Post in grila egala */
 .post-pages { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; }
-.post-pages button { padding: 5px 0; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; width: calc(100% - 8px); justify-self: start; }
+.post-pages button { padding: 5px 0; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; width: calc(100% - 6px); justify-self: start; }
 @media (max-width: 640px) { .post-pages button { width: auto; justify-self: stretch; } }
 @media (max-width: 640px) { .post-pages { grid-template-columns: repeat(6, 1fr); } .post-pages button { font-size: .74rem; padding: 2px 0; line-height: 1.3; } }
