@@ -747,6 +747,8 @@ section.chapter[hidden] { display: none; }
 /* 2D Illustrations: Car Paint = video vertical in stanga (2 randuri), 2 poze una peste alta */
 .masonry.il.cp { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; max-width: 760px; }
 .masonry.il.cp a { margin-bottom: 0; border-radius: 8px; }
-.masonry.il.cp a.vid { grid-row: span 2; display: block; overflow: hidden; }
+.masonry.il.cp a.vid { grid-column: 1 / -1; justify-self: center; width: min(100%, 380px); display: block; overflow: hidden; }
 .masonry.il.cp video { display: block; width: 100%; height: auto; }
 .chapter > h2:first-child { margin-top: 24px; }
+
+@media (max-width: 640px) { .masonry.il.cp a.vid { width: 80%; } }
