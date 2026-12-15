@@ -800,3 +800,8 @@ video:-webkit-full-screen { object-fit: contain !important; background: #000; }
 
 /* no single-word last lines */
 p, .lead, .desc, li { text-wrap: pretty; }
+
+/* Mobile, Graphic Design cards (Samdam, Iceland): smaller titles so Samdam fits on 3 lines */
+@media (max-width: 640px) {
+  main.cat-gd .grid .card h3, #projs .card[data-g="cat-graphic-design"] h3 { font-size: .88rem; }
+}
