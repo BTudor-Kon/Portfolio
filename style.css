@@ -590,7 +590,7 @@ section.chapter[hidden] { display: none; }
   main.project .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   main.project .grid .card .body { padding: 10px 12px 12px; gap: 4px; }
   main.project .grid .card h3 { font-size: .95rem; }
-  main.project .grid .card .tag { font-size: .446rem; }
+  main.project .grid .card .tag { font-size: .513rem; }
   main.project .grid .card .body p:not(.tag) { display: none; }
 }
 
@@ -760,4 +760,4 @@ section.chapter[hidden] { display: none; }
 .chapter > h2:first-child { margin-top: 24px; }
 
 /* etichetele de pe carduri (Game Art · ...) cu 40% mai mici: .78rem -> .468rem */
-.card .tag { font-size: .562rem; }
+.card .tag { font-size: .646rem; }
