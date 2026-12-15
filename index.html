@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="style.css?v=20261215v">
+  <link rel="stylesheet" href="style.css?v=20261215w">
 </head>
 <body>
 
@@ -542,6 +542,16 @@
         projs.forEach(function (c) { c.hidden = c.dataset.g !== f; });
       }
       btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.f); }); });
+      // bara de swipe sub filtre (mobil)
+      var fl = document.querySelector('#work .filters'), bar = document.createElement('div');
+      bar.className = 'fbar'; bar.innerHTML = '<i></i>'; fl.after(bar);
+      var th = bar.firstChild;
+      function upd() {
+        th.style.width = (fl.clientWidth / fl.scrollWidth * 100) + '%';
+        th.style.left = (fl.scrollLeft / fl.scrollWidth * 100) + '%';
+        fl.classList.toggle('at-end', fl.scrollLeft + fl.clientWidth >= fl.scrollWidth - 2);
+      }
+      fl.addEventListener('scroll', upd); window.addEventListener('resize', upd); upd();
     })();
     // Caruselul mare de la Work: arata pe rand fiecare categorie
     (function () {
