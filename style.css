@@ -592,7 +592,7 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   main.project .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   main.project .grid .card .body { padding: 10px 12px 12px; gap: 4px; }
-  main.project .grid .card h3 { font-size: .95rem; }
+  main.project .grid .card h3 { font-size: .88rem; }
   main.project .grid .card .tag { font-size: .487rem; text-wrap: balance; }
   main.project .grid .card .body p:not(.tag) { display: none; }
 }
@@ -788,7 +788,7 @@ video:-webkit-full-screen { object-fit: contain !important; background: #000; }
 @media (max-width: 640px) {
   #projs { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   #projs .card .body { padding: 10px 12px 12px; gap: 4px; }
-  #projs .card h3 { font-size: .95rem; }
+  #projs .card h3 { font-size: .88rem; }
   #projs .card .tag { font-size: .487rem; text-wrap: balance; }
   #projs .card .body p:not(.tag) { display: none; }
 }
