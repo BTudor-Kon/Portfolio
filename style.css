@@ -582,11 +582,11 @@ section.chapter[hidden] { display: none; }
 
 /* Pe telefon: doar sageti (fara titluri), inapoi stanga, inainte dreapta */
 @media (max-width: 640px) {
-  nav.next { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 14px; }
+  nav.next { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 14px; padding: 36px 16px; margin-bottom: -64px; }
   nav.next .nt { display: none; }
-  nav.next a { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--border); border-radius: 50%; line-height: 0; }
+  nav.next a { display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; padding: 0; border: 1px solid var(--border); border-radius: 50%; line-height: 0; }
   nav.next .arr { vertical-align: 0; }
-  nav.next .arr svg { width: 24px; height: 24px; stroke-width: 2.6; }
+  nav.next .arr svg { width: 25px; height: 25px; stroke-width: 2.6; }
   nav.next a.nx { margin-left: auto; }
 }
 
