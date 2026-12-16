@@ -578,9 +578,12 @@ section.chapter[hidden] { display: none; }
   .meta > div { flex: 0 1 auto; min-width: 0; }
 }
 
-/* Pe telefon: "inapoi" si "inainte" mereu unul sub altul, in stanga */
+/* Pe telefon: doar sageti (fara titluri), inapoi stanga, inainte dreapta */
 @media (max-width: 640px) {
-  nav.next { flex-direction: column; align-items: flex-start; gap: 14px; }
+  nav.next { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 14px; }
+  nav.next .nt { display: none; }
+  nav.next a { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 50%; font-size: 1.25rem; line-height: 1; }
+  nav.next a.nx { margin-left: auto; }
 }
 
 /* Heroes on Parallel Fronts: panourile in ordinea numerelor, in 2 grupuri; 3 pe rand pe PC, 2 pe telefon */
