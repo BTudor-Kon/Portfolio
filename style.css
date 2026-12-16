@@ -582,7 +582,7 @@ section.chapter[hidden] { display: none; }
 @media (max-width: 640px) {
   nav.next { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 14px; }
   nav.next .nt { display: none; }
-  nav.next a { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--border); border-radius: 50%; font-size: 1.4rem; line-height: 1; }
+  nav.next a { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 50%; font-size: 1.25rem; line-height: 1; }
   nav.next a.nx { margin-left: auto; }
 }
 
